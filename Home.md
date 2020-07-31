@@ -31,6 +31,7 @@ LetsTalk is an Android application that implements a simple chat utilizing the O
 7. #getport Displays the current port number.
 
 ## Screenshots
+[LetsTalk Screenshots](https://github.com/1998Charles/LetsTalk/tree/master/LetsTalk-ScreenshotsWithIntro)
 
 # 'Build' Script
 
@@ -51,4 +52,4 @@ LetsTalk is an Android application that implements a simple chat utilizing the O
 ### Test Video 
 [Xiaoxi Jia - LetsTalk [PROJECT DEMONSTRATION VIDEO]](https://www.youtube.com/watch?v=QfKm7iDxsDs)
 ### Reference the Test Cases from the SimpleChat
-* [Test cases Phase 1 & 2](https://github.com/1998Charles/LetsTalk/tree/master/TestCasesCouldReference)
+[Test cases Phase 1 & 2](https://github.com/1998Charles/LetsTalk/tree/master/TestCasesCouldReference)
