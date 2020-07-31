@@ -6,16 +6,16 @@ LetsTalk is an Android application that implements a simple chat utilizing the O
 ## User Stories
 ### Login Page
 * Click ⌨️ to hide the keyboard.
-* Enter the login ID at the Login ID column.
-* Enter the hostname at the Host Name column.
-* Enter the port number at the Port Number column.
+* Enter the login ID at the Login ID line.
+* Enter the hostname at the Host Name line.
+* Enter the port number at the Port Number line.
 * Click LOGIN to initiate the chat and build the connection with the server.
 * Get a thanking message after the login.
 * Get a welcome message after going to the chat page.
 * Get an error message if failed to login. 
 
 ### Chat Page
-* Each time, one must tap the Message window(the top first) to fetch the message from the Server or sometimes need to update after 🚀SEND.
+* Each time, one must tap the Message window(the first one from the top) to fetch the message from the Server or sometimes need to update after 🚀SEND.
 * The Command feedback will be displayed on the Edit window; One ought to Clear the feedback before sending anything else.
 * Click 🛰HIDE to hide the keyboard.
 * Click 🚀SEND to send the Command or the message.️
