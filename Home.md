@@ -33,7 +33,11 @@ LetsTalk is an Android application that implements a simple chat utilizing the O
 ## Screenshots
 [LetsTalk Screenshots](https://github.com/1998Charles/LetsTalk/tree/master/LetsTalk-ScreenshotsWithIntro)
 
-# 'Build' Script
+# Instruction
+* OCSF java code
+* SimpleChat java code
+* Android Studio
+* Java 8
 
 # Architecture
 * Started at a Google project template called Login Activity for Phone and Tablet.
@@ -53,3 +57,6 @@ LetsTalk is an Android application that implements a simple chat utilizing the O
 [Xiaoxi Jia - LetsTalk [PROJECT DEMONSTRATION VIDEO]](https://www.youtube.com/watch?v=QfKm7iDxsDs)
 ### Reference the Test Cases from the SimpleChat
 [Test cases Phase 1 & 2](https://github.com/1998Charles/LetsTalk/tree/master/TestCasesCouldReference)
+# Credits
+* [Timothy C. Lethbridge](https://github.com/TimLethbridge)
+* [Android Studio](https://developer.android.com/studio/projects/templates)
