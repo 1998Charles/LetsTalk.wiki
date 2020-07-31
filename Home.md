@@ -48,6 +48,8 @@ LetsTalk is an Android application that implements a simple chat utilizing the O
 * Learn the content of Socket
 * Add new features 
 # Tests
-Tests: 
+### Test Video 
 [Xiaoxi Jia - LetsTalk [PROJECT DEMONSTRATION VIDEO]](https://www.youtube.com/watch?v=QfKm7iDxsDs)
-   
+## Reference the Test Cases from the SimpleChat
+* [Test cases Phase 1](TestCasesCouldReference/Testcases-Phase1.html)
+* [Test cases Phase 2](TestCasesCouldReference/Testcases-Phase2.html)
